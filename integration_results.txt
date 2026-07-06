@@ -1,0 +1,14 @@
+NUMERICAL INTEGRATION RESULTS:
+Simpson's Rule (n=1000):       1.4626517459
+Trapezoidal Rule (n=1000):     1.4626521990
+Gaussian Quadrature (n=10):      5196.6863797159
+Adaptive Simpson (reference):           1.4626517459
+ERROR ANALYSIS:
+Simpson Error:      3.00e-13
+Trapezoidal Error:  4.53e-07
+Gaussian Error:     5.20e+03
+COMPARISON OF METHODS:
+Simpson:         1.4626517459 (error: 3.00e-13)
+Trapezoidal:     1.4626521990 (error: 4.53e-07)
+Gaussian:        5196.6863797159 (error: 5.20e+03)
+Adaptive Simpson: 1.4626517459 (reference)
